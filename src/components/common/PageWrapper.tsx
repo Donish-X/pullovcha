@@ -29,7 +29,6 @@ const PAGE_CONFIG: Record<string, PageConfig> = {
   Customers: { layoutType: "table", breadcrumbCategory: "ecommerce" },
   Products: { layoutType: "table", breadcrumbCategory: "ecommerce" },
   Calendar: { layoutType: "table", breadcrumbCategory: "default" },
-  Charts: { layoutType: "content", breadcrumbCategory: "components" },
   "UI Elements": { layoutType: "content", breadcrumbCategory: "components" },
   Forms: { layoutType: "content", breadcrumbCategory: "components" },
   Tables: { layoutType: "content", breadcrumbCategory: "components" },

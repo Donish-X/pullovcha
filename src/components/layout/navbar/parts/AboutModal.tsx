@@ -46,7 +46,7 @@ export const AboutModal = ({ closeModal, returnFocusRef }: AboutModalProps) => {
           <DialogDescription asChild>
             <div className="text-primaryText text-base md:text-sm 1xl:text-base w-full text-left">
               <p className="mb-4 text-base md:text-sm 1xl:text-base">
-                Nellavio is a free, open-source dashboard starter designed for
+                Pullovcha is a free, open-source dashboard starter designed for
                 building modern SaaS products, internal tools and data-rich
                 admin panels. It provides the UI components, pages and patterns
                 that will give you a solid head start for building your own

@@ -72,8 +72,8 @@ export const metadata: Metadata = {
     type: "website",
     locale: "en_US",
     url: "https://demo.nellavio.com",
-    siteName: "Nellavio",
-    title: "Nellavio | Open Source Next.js Dashboard Starter",
+    siteName: "Nellavi",
+    title: "Pullovcha | Open Source Next.js Dashboard Starter",
     description:
       "Open source Next.js dashboard starter with auth, i18n, 18 pages, 60+ charts and 90+ UI components",
     images: [
